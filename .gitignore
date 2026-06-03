@@ -1,0 +1,12 @@
+# Gitignore for the Gen-ai workspace
+
+# Ignore environment files (all variants like .env, .env.local, .env.production)
+.env*
+
+# Common Python artifacts (optional)
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
